@@ -21,7 +21,7 @@ These are pre-layout standard-cell areas without message memory.
 
 V16 fitted by area but could not be routed on two metal layers. Three attempts ended with 361,000 to 781,000 router violations. V17 keeps V16's pins, protocol and registers, and rewrites the control:
 
-- Host bytes go straight to the registers, with no internal 32-bit AXI bus.
+- Host bytes go straight to the registers, with no internal 32-bit bus in between.
 - One copy of the settings, edge index, lift counter and row number.
 - One address generator serves loading, clearing, decoding, checking and output.
 - An 8-clock subtractor replaces a full divider for reducing coefficients modulo Zc.
