@@ -1,0 +1,7 @@
+# Technology-independent check with Yosys, no PDK needed. Run from the repository root:
+#   yosys -s synth/synth_generic.ys
+read_verilog -sv -DSYNTHESIS rtl/external_memory_link.v rtl/ldpc_external_memory_adapter.v rtl/ldpc_v17_core.v rtl/lifting_size_decoder.v rtl/sat_addsub.v rtl/shared_row_range_decoder.v rtl/v17_coefficient_unit.v rtl/v17_column_rom.v
+hierarchy -check -top ldpc_v16_packet_top
+synth -top ldpc_v16_packet_top -flatten
+check
+stat

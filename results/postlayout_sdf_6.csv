@@ -1,0 +1,7 @@
+corner,bg,zc,result,bits,bit_errors,cycles,sdf_warnings
+min,1,2,PASS,136,0,141246,0
+typ,1,2,PASS,136,0,141246,0
+max,1,2,PASS,136,0,141246,0
+min,2,2,PASS,104,0,85660,0
+typ,2,2,PASS,104,0,85660,0
+max,2,2,PASS,104,0,85660,0

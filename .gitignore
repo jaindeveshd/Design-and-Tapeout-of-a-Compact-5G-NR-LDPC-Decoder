@@ -1,0 +1,27 @@
+# build products
+sim/build/
+*.vcd
+*.fst
+*.log
+*.out
+__pycache__/
+/mapped.v
+# foundry data and anything derived from it must never be committed
+*.gds
+*.gds.gz
+*.oas
+*.lef
+*.def
+*.lib
+*.cdl
+*.cir
+*.sp
+*.spef
+*.sdf
+*.odb
+*.lyrdb
+*.lvsdb
+*.lydrc
+*.lylvs
+*.drc
+*.lvs
